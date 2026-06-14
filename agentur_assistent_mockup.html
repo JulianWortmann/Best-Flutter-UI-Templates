@@ -7,30 +7,85 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- SVG icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="ic-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="9" y="2" width="6" height="11" rx="3"/>
+      <path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="9" y1="22" x2="15" y2="22"/>
+    </symbol>
+    <symbol id="ic-stop" viewBox="0 0 24 24" fill="currentColor">
+      <rect x="6" y="6" width="12" height="12" rx="2"/>
+    </symbol>
+    <symbol id="ic-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+    </symbol>
+    <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+    </symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"/>
+    </symbol>
+    <symbol id="ic-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+    </symbol>
+    <symbol id="ic-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+    </symbol>
+    <symbol id="ic-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+    </symbol>
+    <symbol id="ic-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="9 18 15 12 9 6"/>
+    </symbol>
+    <symbol id="ic-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"/>
+    </symbol>
+    <symbol id="ic-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+    </symbol>
+    <symbol id="ic-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+    </symbol>
+    <symbol id="ic-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+    </symbol>
+    <symbol id="ic-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"/>
+    </symbol>
+    <symbol id="ic-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+    </symbol>
+    <symbol id="ic-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+    </symbol>
+    <symbol id="ic-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>
+    </symbol>
+  </svg>
+
   <style>
     :root {
-      /* Repo palette — navy/teal */
-      --primary:        #1A3A5C;
-      --primary-mid:    #2563A8;
-      --primary-light:  #54D3C2;
-      --accent:         #00B6F0;
-      --surface:        #F8FAFB;
-      --surface-card:   #FFFFFF;
-      --surface-input:  #F2F3F8;
-      --on-surface:     #17262A;
-      --on-muted:       #4A6572;
-      --outline:        #E0E0E0;
-      --success:        #27AE60;
-      --warning:        #F1B440;
-      --danger:         #E74C3C;
-      --shadow-sm:      0 4px 12px rgba(26,58,92,.10);
-      --shadow-md:      0 8px 24px rgba(26,58,92,.14);
-      --shadow-lg:      0 16px 40px rgba(26,58,92,.18);
+      --primary:       #1A3A5C;
+      --primary-mid:   #2563A8;
+      --primary-light: #54D3C2;
+      --accent:        #00B6F0;
+      --surface:       #F8FAFB;
+      --surface-card:  #FFFFFF;
+      --surface-input: #F2F3F8;
+      --on-surface:    #17262A;
+      --on-muted:      #4A6572;
+      --outline:       #E3E8EE;
+      --success:       #27AE60;
+      --warning:       #D4870A;
+      --danger:        #D63B3B;
+      --shadow-sm:     0 2px 8px rgba(26,58,92,.08);
+      --shadow-md:     0 6px 20px rgba(26,58,92,.12);
+      --shadow-lg:     0 14px 40px rgba(26,58,92,.18);
       --r-xs:  8px;
       --r-sm: 16px;
       --r-md: 24px;
       --r-lg: 32px;
-      --r-xl: 40px;
       --phone-w: 400px;
       font-family: 'Work Sans', ui-sans-serif, system-ui, sans-serif;
     }
@@ -40,8 +95,8 @@
     body {
       min-height: 100vh;
       background:
-        radial-gradient(ellipse at 10% 5%,  rgba(84,211,194,.18), transparent 36%),
-        radial-gradient(ellipse at 90% 95%, rgba(37,99,168,.20), transparent 40%),
+        radial-gradient(ellipse at 10% 5%,  rgba(84,211,194,.15), transparent 36%),
+        radial-gradient(ellipse at 90% 95%, rgba(37,99,168,.18), transparent 40%),
         linear-gradient(155deg, #EDF5FF 0%, #F8FAFB 55%, #E6F0F8 100%);
       color: var(--on-surface);
       display: grid;
@@ -58,778 +113,575 @@
     }
 
     /* ── Side panels ── */
-    .side {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
+    .side { display: flex; flex-direction: column; gap: 18px; }
 
     .eyebrow {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 10px;
+      font-size: 11px; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 10px;
     }
 
     .side h1 {
-      font-size: clamp(26px, 3.6vw, 48px);
-      font-weight: 800;
-      line-height: 1.05;
-      letter-spacing: -0.04em;
-      color: var(--primary);
-      margin-bottom: 14px;
+      font-size: clamp(24px, 3.4vw, 44px); font-weight: 800; line-height: 1.06;
+      letter-spacing: -0.04em; color: var(--primary); margin-bottom: 12px;
     }
 
-    .side p {
-      font-size: 15px;
-      color: var(--on-muted);
-      line-height: 1.6;
-    }
+    .side p { font-size: 14px; color: var(--on-muted); line-height: 1.6; }
 
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 6px;
-    }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 8px; }
 
     .chip {
-      padding: 6px 12px;
-      background: rgba(255,255,255,.76);
-      border: 1px solid var(--outline);
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--on-muted);
+      padding: 5px 10px; background: rgba(255,255,255,.72);
+      border: 1px solid var(--outline); border-radius: 999px;
+      font-size: 11px; font-weight: 600; color: var(--on-muted);
     }
 
     .note-block {
-      background: rgba(255,255,255,.72);
-      border: 1px solid var(--outline);
-      border-radius: var(--r-sm);
-      padding: 18px;
+      background: rgba(255,255,255,.68);
+      border: 1px solid var(--outline); border-radius: var(--r-sm); padding: 16px;
     }
 
-    .note-block h3 {
-      font-size: 15px;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--primary);
-    }
-
-    .note-block ul {
-      padding-left: 16px;
-      color: var(--on-muted);
-      font-size: 13px;
-      line-height: 1.65;
-    }
+    .note-block h3 { font-size: 13px; font-weight: 700; margin-bottom: 7px; color: var(--primary); }
+    .note-block ul { padding-left: 15px; color: var(--on-muted); font-size: 12px; line-height: 1.7; }
 
     /* ── Phone shell ── */
     .phone-shell {
-      width: var(--phone-w);
-      height: 832px;
-      border-radius: 52px;
-      padding: 14px;
+      width: var(--phone-w); height: 832px;
+      border-radius: 52px; padding: 14px;
       background: linear-gradient(150deg, #1A2E40, #0A1520);
-      box-shadow: 0 32px 80px rgba(10,21,32,.40), 0 0 0 1px rgba(255,255,255,.06);
-      position: relative;
-      flex-shrink: 0;
+      box-shadow: 0 32px 80px rgba(10,21,32,.42), 0 0 0 1px rgba(255,255,255,.06);
+      position: relative; flex-shrink: 0;
     }
 
     .phone-shell::before {
-      content: "";
-      position: absolute;
-      top: 10px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 110px;
-      height: 26px;
-      background: #0A1520;
-      border-radius: 0 0 16px 16px;
-      z-index: 10;
+      content: ""; position: absolute; top: 10px; left: 50%; transform: translateX(-50%);
+      width: 110px; height: 24px; background: #0A1520;
+      border-radius: 0 0 14px 14px; z-index: 10;
     }
 
     .phone {
-      height: 100%;
-      border-radius: 40px;
-      overflow: hidden;
-      background: var(--surface);
-      display: flex;
-      flex-direction: column;
-      position: relative;
+      height: 100%; border-radius: 40px; overflow: hidden;
+      background: var(--surface); display: flex; flex-direction: column; position: relative;
     }
 
     /* ── Status bar ── */
     .statusbar {
-      height: 42px;
-      padding: 12px 22px 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--on-surface);
-      position: relative;
-      z-index: 5;
-      flex-shrink: 0;
+      height: 40px; padding: 11px 22px 0;
+      display: flex; justify-content: space-between; align-items: flex-start;
+      font-size: 12px; font-weight: 700; color: var(--on-surface);
+      flex-shrink: 0; position: relative; z-index: 5;
     }
 
-    .sb-icons {
-      display: flex;
-      gap: 5px;
-      align-items: center;
-      font-size: 11px;
-    }
+    .sb-icons { display: flex; gap: 5px; align-items: center; font-size: 11px; }
 
     /* ── App header ── */
     .app-header {
-      padding: 8px 18px 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-shrink: 0;
-      border-bottom: 1px solid var(--outline);
+      padding: 8px 16px 10px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-shrink: 0; border-bottom: 1px solid var(--outline);
       background: var(--surface-card);
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .brand { display: flex; align-items: center; gap: 10px; }
 
     .logo {
-      width: 38px;
-      height: 38px;
-      border-radius: 12px;
+      width: 36px; height: 36px; border-radius: 11px;
       background: linear-gradient(135deg, var(--primary), var(--primary-mid));
-      color: #fff;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 14px;
-      box-shadow: 0 6px 14px rgba(26,58,92,.28);
-      flex-shrink: 0;
+      color: #fff; display: grid; place-items: center;
+      font-weight: 800; font-size: 13px;
+      box-shadow: 0 4px 12px rgba(26,58,92,.26); flex-shrink: 0;
     }
 
-    .brand-name {
-      font-weight: 700;
-      font-size: 16px;
-      letter-spacing: -0.02em;
-      line-height: 1.1;
+    .brand-name { font-weight: 700; font-size: 15px; letter-spacing: -0.02em; line-height: 1.1; }
+    .brand-sub  { font-size: 11px; color: var(--on-muted); margin-top: 1px; }
+
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+
+    .icon-btn {
+      position: relative; width: 34px; height: 34px; border-radius: 50%;
+      border: 0; background: var(--surface-input);
+      cursor: pointer; display: grid; place-items: center;
+      color: var(--on-muted); transition: background .14s;
     }
 
-    .brand-sub {
-      font-size: 11px;
-      color: var(--on-muted);
-      margin-top: 1px;
-    }
+    .icon-btn:hover { background: var(--outline); }
 
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .notif-btn {
-      position: relative;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      border: 0;
-      background: var(--surface-input);
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      font-size: 17px;
-      transition: background .15s;
-    }
-
-    .notif-btn:hover { background: var(--outline); }
+    .icon-btn svg { width: 17px; height: 17px; }
 
     .notif-badge {
-      position: absolute;
-      top: 2px;
-      right: 2px;
-      width: 16px;
-      height: 16px;
-      border-radius: 50%;
-      background: var(--danger);
-      color: white;
-      font-size: 9px;
-      font-weight: 800;
-      display: grid;
-      place-items: center;
+      position: absolute; top: 1px; right: 1px;
+      width: 15px; height: 15px; border-radius: 50%;
+      background: var(--danger); color: white;
+      font-size: 8px; font-weight: 800; display: grid; place-items: center;
       border: 2px solid var(--surface-card);
     }
 
     .avatar {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: var(--primary);
-      color: white;
-      display: grid;
-      place-items: center;
-      font-weight: 700;
-      font-size: 13px;
-      border: 2px solid var(--outline);
-      flex-shrink: 0;
+      width: 34px; height: 34px; border-radius: 50%;
+      background: var(--primary); color: white; display: grid; place-items: center;
+      font-weight: 700; font-size: 12px; border: 2px solid var(--outline); flex-shrink: 0;
     }
 
-    /* ── Scroll content ── */
-    .screen {
-      flex: 1;
-      overflow: hidden;
-      position: relative;
-    }
+    /* ── Scroll area ── */
+    .screen { flex: 1; overflow: hidden; position: relative; }
 
     .content {
-      height: 100%;
-      overflow-y: auto;
-      padding: 14px 14px 100px;
+      height: 100%; overflow-y: auto;
+      padding: 16px 16px 96px;
       scroll-behavior: smooth;
     }
 
     .content::-webkit-scrollbar { width: 0; }
 
     /* ── Views ── */
-    .view { display: none; animation: fadein .2s ease both; }
+    .view { display: none; animation: fadein .18s ease both; }
     .view.active { display: block; }
 
     @keyframes fadein {
-      from { opacity: 0; transform: translateY(6px); }
+      from { opacity: 0; transform: translateY(5px); }
       to   { opacity: 1; transform: translateY(0); }
     }
 
-    /* ── Hero card ── */
-    .hero {
+    /* ══════════════════════════════════
+       HEUTE — flat, no nesting
+    ══════════════════════════════════ */
+
+    .greeting {
+      padding: 4px 2px 18px;
+    }
+
+    .greeting-label {
+      font-size: 11px; font-weight: 700; letter-spacing: .10em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 6px;
+    }
+
+    .greeting-title {
+      font-size: 20px; font-weight: 800; letter-spacing: -0.04em;
+      color: var(--primary); line-height: 1.15;
+    }
+
+    /* Input bar — prominent standalone */
+    .input-bar {
+      background: var(--surface-card);
+      border: 1.5px solid var(--outline);
       border-radius: var(--r-md);
-      padding: 20px;
-      color: #fff;
-      background:
-        radial-gradient(circle at 88% 14%, rgba(255,255,255,.22), transparent 28%),
-        linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 55%, var(--accent) 100%);
-      box-shadow: var(--shadow-lg);
-      margin-bottom: 14px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      border: 18px solid rgba(255,255,255,.10);
-      right: -56px; bottom: -60px;
-    }
-
-    .hero-label {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: .10em;
-      text-transform: uppercase;
-      opacity: .8;
-      margin-bottom: 8px;
-    }
-
-    .hero-title {
-      font-size: 21px;
-      font-weight: 800;
-      line-height: 1.1;
-      letter-spacing: -0.04em;
-      margin-bottom: 16px;
-      max-width: 270px;
-      position: relative;
-      z-index: 1;
-    }
-
-    /* ── Input area (mic + text) ── */
-    .input-area {
-      background: rgba(255,255,255,.18);
-      border: 1px solid rgba(255,255,255,.28);
-      border-radius: var(--r-sm);
-      padding: 10px;
-      position: relative;
-      z-index: 1;
+      padding: 10px 10px 10px 14px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 20px;
     }
 
     .input-row {
-      display: flex;
-      gap: 8px;
-      align-items: flex-end;
+      display: flex; gap: 8px; align-items: flex-end;
     }
 
-    .mic-btn {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: #fff;
-      color: var(--primary-mid);
-      display: grid;
-      place-items: center;
-      font-size: 20px;
-      flex-shrink: 0;
-      cursor: pointer;
-      border: 0;
-      box-shadow: 0 4px 12px rgba(0,0,0,.16);
-      transition: transform .12s, box-shadow .12s;
-    }
-
-    .mic-btn:hover { transform: scale(1.06); box-shadow: 0 6px 16px rgba(0,0,0,.22); }
-    .mic-btn.active { background: var(--danger); color: #fff; animation: pulse 1.4s ease infinite; }
-
-    @keyframes pulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(231,76,60,.4); }
-      50%       { box-shadow: 0 0 0 10px rgba(231,76,60,0); }
-    }
-
-    .text-input-wrap {
+    .input-field-wrap {
       flex: 1;
-      background: rgba(255,255,255,.14);
-      border: 1px solid rgba(255,255,255,.30);
-      border-radius: 12px;
-      padding: 10px 12px;
-      min-height: 42px;
-      display: flex;
-      align-items: center;
     }
 
-    .text-input-wrap textarea {
-      background: transparent;
-      border: 0;
-      outline: 0;
-      resize: none;
-      color: #fff;
-      font-family: inherit;
-      font-size: 13px;
-      line-height: 1.4;
-      width: 100%;
-      max-height: 72px;
+    .input-field-wrap textarea {
+      width: 100%; background: transparent; border: 0; outline: 0;
+      resize: none; color: var(--on-surface);
+      font-family: inherit; font-size: 14px; line-height: 1.5;
+      padding: 2px 0; max-height: 88px;
     }
 
-    .text-input-wrap textarea::placeholder { color: rgba(255,255,255,.56); }
+    .input-field-wrap textarea::placeholder { color: #9BAAB5; }
+
+    .input-divider {
+      height: 1px; background: var(--outline); margin: 8px 0;
+    }
+
+    .input-actions {
+      display: flex; align-items: center; gap: 6px;
+    }
+
+    .mic-pill {
+      display: flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: 999px; border: 0;
+      background: var(--surface-input); color: var(--on-muted);
+      font-family: inherit; font-size: 12px; font-weight: 600;
+      cursor: pointer; transition: background .14s, color .14s;
+    }
+
+    .mic-pill svg { width: 14px; height: 14px; }
+
+    .mic-pill:hover { background: #E0E8F0; }
+
+    .mic-pill.active {
+      background: #FEECEC; color: var(--danger);
+      animation: pulse-pill 1.6s ease infinite;
+    }
+
+    @keyframes pulse-pill {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(214,59,59,.28); }
+      50%       { box-shadow: 0 0 0 6px rgba(214,59,59,0); }
+    }
+
+    .input-spacer { flex: 1; }
 
     .send-btn {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: rgba(255,255,255,.24);
-      border: 0;
-      color: #fff;
-      font-size: 16px;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      transition: background .12s;
+      width: 34px; height: 34px; border-radius: 50%; border: 0;
+      background: var(--primary-mid); color: #fff;
+      display: grid; place-items: center; cursor: pointer;
+      box-shadow: 0 4px 12px rgba(37,99,168,.28);
+      transition: transform .12s, box-shadow .12s;
       flex-shrink: 0;
     }
 
-    .send-btn:hover { background: rgba(255,255,255,.36); }
+    .send-btn:hover { transform: scale(1.08); box-shadow: 0 6px 16px rgba(37,99,168,.36); }
+    .send-btn svg { width: 15px; height: 15px; }
 
-    .input-hint {
-      font-size: 11px;
-      color: rgba(255,255,255,.62);
-      margin-top: 8px;
-      text-align: center;
-    }
-
-    /* ── Section titles ── */
-    .section-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      margin: 18px 2px 10px;
-    }
-
-    .section-head h2 {
-      font-size: 17px;
-      font-weight: 700;
-      letter-spacing: -0.035em;
-    }
-
-    .section-head .count {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--accent);
-    }
-
-    /* ── Chat ── */
-    .chat-card {
-      background: var(--surface-card);
-      border: 1px solid var(--outline);
-      border-radius: var(--r-sm);
-      padding: 12px;
-      margin-bottom: 12px;
-      box-shadow: var(--shadow-sm);
-    }
+    /* Conversation — no outer card wrapper */
+    .convo { margin-bottom: 20px; }
 
     .bubble {
-      padding: 10px 12px;
-      border-radius: 14px;
-      margin-bottom: 8px;
-      font-size: 12px;
-      line-height: 1.5;
+      padding: 10px 13px; border-radius: 14px;
+      margin-bottom: 8px; font-size: 13px; line-height: 1.55;
     }
 
     .bubble.user {
-      background: var(--primary);
-      color: #fff;
-      border-bottom-right-radius: 4px;
-      margin-left: 28px;
+      background: var(--primary); color: #fff;
+      border-bottom-right-radius: 4px; margin-left: 32px;
     }
 
     .bubble.ai {
-      background: var(--surface-input);
+      background: var(--surface-card);
+      border: 1px solid var(--outline);
       color: var(--on-surface);
-      border-bottom-left-radius: 4px;
-      margin-right: 14px;
+      border-bottom-left-radius: 4px; margin-right: 20px;
+      box-shadow: var(--shadow-sm);
     }
 
     .bubble.ai strong { color: var(--primary-mid); }
 
-    .action-row {
-      display: flex;
-      gap: 7px;
-      margin-top: 10px;
-      flex-wrap: wrap;
+    .convo-actions { display: flex; gap: 7px; padding-left: 0; }
+
+    /* Section headers */
+    .section-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      margin: 2px 0 12px;
     }
 
-    /* ── Cards ── */
-    .card {
-      background: var(--surface-card);
-      border: 1px solid var(--outline);
-      border-radius: var(--r-sm);
-      padding: 14px;
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 10px;
+    .section-head h2 { font-size: 15px; font-weight: 700; letter-spacing: -0.03em; }
+    .section-head .count { font-size: 11px; font-weight: 700; color: var(--accent); }
+
+    /* Flat step list */
+    .step-list { display: grid; gap: 0; }
+
+    .step-item {
+      display: flex; gap: 12px; align-items: flex-start;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--outline);
     }
 
-    .card-title {
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 7px;
+    .step-item:last-child { border-bottom: 0; }
+
+    .step-dot {
+      width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+      background: var(--surface-input); color: var(--primary-mid);
+      display: grid; place-items: center;
     }
 
-    .card-text {
-      color: var(--on-muted);
-      font-size: 12px;
-      line-height: 1.5;
-    }
+    .step-dot svg { width: 14px; height: 14px; }
 
-    /* ── Buttons ── */
+    .step-title { font-size: 13px; font-weight: 700; margin-bottom: 3px; }
+    .step-text  { font-size: 12px; color: var(--on-muted); line-height: 1.45; }
+
+    /* ══════════════════════════════════
+       Buttons
+    ══════════════════════════════════ */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 8px 13px;
-      border-radius: var(--r-xs);
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      border: 0;
-      transition: transform .10s, box-shadow .10s, background .10s;
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 8px 13px; border-radius: var(--r-xs); border: 0;
+      font-family: inherit; font-size: 12px; font-weight: 700;
+      cursor: pointer; transition: transform .10s, box-shadow .10s;
     }
 
     .btn:hover { transform: translateY(-1px); }
 
     .btn-primary {
       background: linear-gradient(135deg, var(--primary-mid), var(--accent));
-      color: #fff;
-      box-shadow: 0 6px 16px rgba(37,99,168,.26);
+      color: #fff; box-shadow: 0 4px 14px rgba(37,99,168,.24);
     }
 
-    .btn-primary:hover { box-shadow: 0 8px 20px rgba(37,99,168,.34); }
+    .btn-primary:hover { box-shadow: 0 6px 18px rgba(37,99,168,.32); }
 
     .btn-ghost {
-      background: var(--surface-input);
-      color: var(--on-muted);
+      background: var(--surface-input); color: var(--on-muted);
       border: 1px solid var(--outline);
     }
 
-    /* ── Tags ── */
+    /* Tags */
     .tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 4px 8px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 700;
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 700;
     }
 
-    .tag-new  { background: #EAF4FF; color: var(--primary-mid); border: 1px solid #BDD8F5; }
-    .tag-ok   { background: #E8F8EF; color: #1A7A48; border: 1px solid #B0DFC5; }
-    .tag-warn { background: #FEF6E4; color: #8A5A00; border: 1px solid #F5D898; }
-    .tag-danger { background: #FEECEC; color: #B22A2A; border: 1px solid #F5BBBB; }
+    .tag-new    { background: #EAF4FF; color: var(--primary-mid); border: 1px solid #C0D9F5; }
+    .tag-ok     { background: #E8F8EF; color: #1A7A48;            border: 1px solid #B0DFC5; }
+    .tag-warn   { background: #FEF3E0; color: #8A5A00;            border: 1px solid #F5D898; }
+    .tag-danger { background: #FEECEC; color: #B22A2A;            border: 1px solid #F5BBBB; }
 
-    /* ── Analysis tiles ── */
-    .analysis-grid { display: grid; gap: 8px; }
+    /* ══════════════════════════════════
+       ANALYSE — accordion
+    ══════════════════════════════════ */
+    .accord { display: grid; gap: 0; border: 1px solid var(--outline); border-radius: var(--r-sm); overflow: hidden; }
 
-    .tile {
+    .accord-item { border-bottom: 1px solid var(--outline); }
+    .accord-item:last-child { border-bottom: 0; }
+
+    .accord-head {
+      display: grid; grid-template-columns: 36px 1fr 20px;
+      align-items: center; gap: 10px;
+      padding: 13px 14px;
       background: var(--surface-card);
-      border: 1px solid var(--outline);
-      border-radius: var(--r-sm);
-      padding: 12px;
-      display: grid;
-      grid-template-columns: 40px 1fr 18px;
-      align-items: center;
-      gap: 10px;
+      cursor: pointer; user-select: none;
+      transition: background .14s;
+    }
+
+    .accord-head:hover { background: var(--surface-input); }
+
+    .accord-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--surface-input); color: var(--primary-mid);
+      display: grid; place-items: center;
+    }
+
+    .accord-icon svg { width: 17px; height: 17px; }
+
+    .accord-name { font-size: 13px; font-weight: 700; }
+    .accord-meta { font-size: 11px; color: var(--on-muted); margin-top: 1px; }
+
+    .accord-chev {
+      color: var(--on-muted); transition: transform .22s ease;
+      display: grid; place-items: center;
+    }
+
+    .accord-chev svg { width: 16px; height: 16px; }
+
+    .accord-item.open .accord-chev { transform: rotate(90deg); }
+
+    .accord-body {
+      max-height: 0; overflow: hidden;
+      transition: max-height .28s ease, padding .28s ease;
+      background: var(--surface);
+      font-size: 12px; color: var(--on-muted); line-height: 1.6;
+      padding: 0 14px;
+    }
+
+    .accord-item.open .accord-body {
+      max-height: 300px;
+      padding: 12px 14px 14px;
+    }
+
+    .accord-body p { margin-bottom: 8px; }
+    .accord-body p:last-child { margin-bottom: 0; }
+
+    .ai-insight {
+      background: var(--surface-card); border: 1px solid var(--outline);
+      border-radius: var(--r-sm); padding: 14px; margin-top: 16px;
       box-shadow: var(--shadow-sm);
     }
 
-    .tile-icon {
-      width: 40px; height: 40px;
-      border-radius: 12px;
-      background: var(--surface-input);
-      color: var(--primary-mid);
-      display: grid;
-      place-items: center;
-      font-size: 18px;
+    .ai-insight .card-title {
+      font-size: 13px; font-weight: 700; margin-bottom: 6px;
+      display: flex; align-items: center; gap: 7px;
     }
 
-    .tile-name { font-size: 13px; font-weight: 700; margin-bottom: 2px; }
-    .tile-meta { font-size: 11px; color: var(--on-muted); }
-    .chevron { color: var(--on-muted); font-size: 14px; font-weight: 700; }
+    .ai-insight .card-title svg { width: 15px; height: 15px; color: var(--primary-mid); }
 
-    /* ── Measure cards ── */
+    /* ══════════════════════════════════
+       MASSNAHMEN
+    ══════════════════════════════════ */
     .measure {
-      background: var(--surface-card);
-      border: 1px solid var(--outline);
-      border-radius: var(--r-sm);
-      padding: 14px;
-      margin-bottom: 10px;
+      background: var(--surface-card); border: 1px solid var(--outline);
+      border-radius: var(--r-sm); padding: 14px; margin-bottom: 10px;
       box-shadow: var(--shadow-sm);
     }
 
     .measure-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-      margin-bottom: 10px;
+      display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 8px; margin-bottom: 10px;
     }
 
     .measure-title { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+    .measure-text  { font-size: 12px; color: var(--on-muted); line-height: 1.45; }
 
-    .progress-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 10px;
-    }
+    .progress-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
 
-    .bar-track {
-      flex: 1;
-      height: 7px;
-      border-radius: 999px;
-      background: var(--surface-input);
-      overflow: hidden;
-    }
+    .bar-track { flex: 1; height: 6px; border-radius: 999px; background: var(--surface-input); overflow: hidden; }
 
     .bar-fill {
-      height: 100%;
-      border-radius: inherit;
+      height: 100%; border-radius: inherit;
       background: linear-gradient(90deg, var(--primary-mid), var(--primary-light));
     }
 
-    .bar-pct {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--on-muted);
-      width: 28px;
-      text-align: right;
+    .bar-pct { font-size: 11px; font-weight: 700; color: var(--on-muted); width: 28px; text-align: right; }
+
+    /* ══════════════════════════════════
+       DASHBOARD
+    ══════════════════════════════════ */
+    .hero {
+      border-radius: var(--r-md); padding: 20px; color: #fff;
+      background:
+        radial-gradient(circle at 88% 14%, rgba(255,255,255,.18), transparent 28%),
+        linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 55%, var(--accent) 100%);
+      box-shadow: var(--shadow-lg); margin-bottom: 14px; position: relative; overflow: hidden;
     }
 
-    /* ── Metrics ── */
-    .metric-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .hero::after {
+      content: ""; position: absolute;
+      width: 140px; height: 140px; border-radius: 50%;
+      border: 16px solid rgba(255,255,255,.09);
+      right: -52px; bottom: -54px;
+    }
+
+    .hero-label {
+      font-size: 11px; font-weight: 700; letter-spacing: .10em;
+      text-transform: uppercase; opacity: .76; margin-bottom: 7px;
+    }
+
+    .hero-title {
+      font-size: 19px; font-weight: 800; line-height: 1.15;
+      letter-spacing: -0.04em; margin-bottom: 0;
+      position: relative; z-index: 1;
+    }
+
+    .hero-sub {
+      font-size: 12px; opacity: .78; margin-top: 8px;
+      position: relative; z-index: 1;
+    }
+
+    .metric-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
 
     .metric {
-      background: var(--surface-card);
-      border: 1px solid var(--outline);
-      border-radius: var(--r-sm);
-      padding: 14px;
-      box-shadow: var(--shadow-sm);
+      background: var(--surface-card); border: 1px solid var(--outline);
+      border-radius: var(--r-sm); padding: 14px; box-shadow: var(--shadow-sm);
     }
 
     .metric-val {
-      font-size: 26px;
-      font-weight: 800;
-      letter-spacing: -0.06em;
-      color: var(--primary);
-      line-height: 1;
-      margin-bottom: 5px;
+      font-size: 24px; font-weight: 800; letter-spacing: -0.05em;
+      color: var(--primary); line-height: 1; margin-bottom: 4px;
     }
 
     .metric-label { font-size: 11px; color: var(--on-muted); line-height: 1.35; }
 
-    .bench-list { display: grid; gap: 10px; }
+    .bench-card {
+      background: var(--surface-card); border: 1px solid var(--outline);
+      border-radius: var(--r-sm); padding: 14px; box-shadow: var(--shadow-sm);
+    }
 
-    .bench-row { display: grid; gap: 4px; }
+    .bench-list { display: grid; gap: 10px; }
+    .bench-row  { display: grid; gap: 5px; }
 
     .bench-head {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--on-muted);
+      display: flex; justify-content: space-between;
+      font-size: 12px; font-weight: 600; color: var(--on-muted);
     }
 
-    /* ── Notifications panel ── */
+    /* ══════════════════════════════════
+       REPORTING
+    ══════════════════════════════════ */
+    .report-card {
+      background: var(--surface-card); border: 1px solid var(--outline);
+      border-radius: var(--r-sm); padding: 16px; margin-bottom: 10px;
+      box-shadow: var(--shadow-sm); position: relative; overflow: hidden;
+    }
+
+    .report-card::after {
+      content: "PDF"; position: absolute; right: -4px; top: 12px;
+      font-size: 38px; font-weight: 800; letter-spacing: -0.08em;
+      color: rgba(37,99,168,.07); transform: rotate(90deg);
+    }
+
+    .report-title { font-size: 14px; font-weight: 700; margin-bottom: 5px; letter-spacing: -0.02em; }
+    .report-text  { font-size: 12px; color: var(--on-muted); line-height: 1.5; margin-bottom: 12px; }
+
+    /* ══════════════════════════════════
+       NOTIFICATION overlay
+    ══════════════════════════════════ */
     .notif-panel {
-      position: absolute;
-      top: 0; left: 0; right: 0; bottom: 0;
-      background: var(--surface);
-      z-index: 30;
-      display: none;
-      flex-direction: column;
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: var(--surface); z-index: 30;
+      display: none; flex-direction: column;
     }
 
-    .notif-panel.open { display: flex; animation: slidein .18s ease; }
+    .notif-panel.open { display: flex; animation: fadein .18s ease; }
 
-    @keyframes slidein {
-      from { opacity: 0; transform: translateY(-8px); }
-      to   { opacity: 1; transform: translateY(0); }
+    .notif-hdr {
+      padding: 14px 16px 10px; border-bottom: 1px solid var(--outline);
+      display: flex; align-items: center; justify-content: space-between;
+      background: var(--surface-card); flex-shrink: 0;
     }
 
-    .notif-header {
-      padding: 14px 16px 10px;
-      border-bottom: 1px solid var(--outline);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: var(--surface-card);
-      flex-shrink: 0;
-    }
+    .notif-hdr h2 { font-size: 16px; font-weight: 700; }
 
-    .notif-header h2 { font-size: 17px; font-weight: 700; }
-
-    .notif-close {
-      width: 30px; height: 30px;
-      border-radius: 50%;
-      border: 0;
-      background: var(--surface-input);
-      font-size: 16px;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
+    .close-btn {
+      width: 28px; height: 28px; border-radius: 50%; border: 0;
+      background: var(--surface-input); cursor: pointer;
+      display: grid; place-items: center; color: var(--on-muted);
+      font-size: 14px; font-weight: 700;
     }
 
     .notif-scroll { flex: 1; overflow-y: auto; padding: 12px 14px 20px; }
     .notif-scroll::-webkit-scrollbar { width: 0; }
 
     .notif-item {
-      background: var(--surface-card);
-      border: 1px solid var(--outline);
-      border-radius: var(--r-sm);
-      padding: 12px;
-      margin-bottom: 8px;
-      display: grid;
-      grid-template-columns: 36px 1fr;
-      gap: 10px;
+      background: var(--surface-card); border: 1px solid var(--outline);
+      border-radius: var(--r-sm); padding: 12px; margin-bottom: 8px;
+      display: grid; grid-template-columns: 34px 1fr; gap: 10px;
       box-shadow: var(--shadow-sm);
     }
 
     .notif-dot {
-      width: 36px; height: 36px;
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      color: #fff;
-      font-size: 16px;
-      font-weight: 800;
+      width: 34px; height: 34px; border-radius: 10px;
+      display: grid; place-items: center; color: #fff;
     }
 
+    .notif-dot svg { width: 16px; height: 16px; }
+
     .nd-primary { background: var(--primary-mid); }
-    .nd-warn    { background: var(--warning); color: var(--on-surface); }
+    .nd-warn    { background: var(--warning); }
     .nd-danger  { background: var(--danger); }
     .nd-ok      { background: var(--success); }
 
-    .notif-title { font-size: 13px; font-weight: 700; margin-bottom: 3px; }
-    .notif-text  { font-size: 12px; color: var(--on-muted); line-height: 1.4; }
+    .notif-title { font-size: 13px; font-weight: 700; margin-bottom: 2px; }
+    .notif-text  { font-size: 11px; color: var(--on-muted); line-height: 1.4; }
 
-    /* ── Reporting ── */
-    .report-card {
-      background: var(--surface-card);
-      border: 1px solid var(--outline);
-      border-radius: var(--r-sm);
-      padding: 16px;
-      margin-bottom: 10px;
-      box-shadow: var(--shadow-sm);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .report-card::after {
-      content: "PDF";
-      position: absolute;
-      right: -6px; top: 14px;
-      font-size: 40px;
-      font-weight: 800;
-      letter-spacing: -0.08em;
-      color: rgba(37,99,168,.07);
-      transform: rotate(90deg);
-    }
-
-    .report-title { font-size: 15px; font-weight: 700; margin-bottom: 6px; letter-spacing: -0.025em; }
-
-    /* ── Bottom nav ── */
+    /* ══════════════════════════════════
+       BOTTOM NAV
+    ══════════════════════════════════ */
     .bottom-nav {
-      position: absolute;
-      left: 10px; right: 10px; bottom: 10px;
-      height: 74px;
-      background: rgba(255,255,255,.95);
-      border: 1px solid rgba(200,215,225,.80);
-      border-radius: 26px;
-      box-shadow: var(--shadow-md);
+      position: absolute; left: 10px; right: 10px; bottom: 10px; height: 68px;
+      background: rgba(255,255,255,.95); border: 1px solid rgba(200,215,225,.80);
+      border-radius: 24px; box-shadow: var(--shadow-md);
       backdrop-filter: blur(20px);
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      padding: 6px;
-      z-index: 20;
+      display: grid; grid-template-columns: repeat(5, 1fr);
+      padding: 5px; z-index: 20;
     }
 
     .nav-item {
-      border: 0;
-      background: transparent;
-      box-shadow: none;
-      border-radius: 18px;
-      padding: 6px 4px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 3px;
-      color: var(--on-muted);
-      font-size: 10px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background .14s, color .14s;
+      border: 0; background: transparent; box-shadow: none; border-radius: 18px;
+      padding: 5px 4px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 3px; color: var(--on-muted); font-size: 10px; font-weight: 700;
+      cursor: pointer; transition: background .14s, color .14s;
     }
 
     .nav-item:hover { background: var(--surface-input); }
 
-    .nav-icon { font-size: 20px; line-height: 1; }
+    .nav-icon { display: grid; place-items: center; }
+    .nav-icon svg { width: 20px; height: 20px; }
 
     .nav-item.active {
       background: linear-gradient(135deg, var(--primary), var(--primary-mid));
       color: #fff;
-      box-shadow: 0 6px 14px rgba(26,58,92,.22);
+      box-shadow: 0 4px 12px rgba(26,58,92,.22);
     }
 
     /* ── Responsive ── */
     @media (max-width: 980px) {
       .stage { grid-template-columns: 1fr; place-items: center; }
-      .side { width: min(100%, var(--phone-w)); }
+      .side  { width: min(100%, var(--phone-w)); }
       .side:first-child { text-align: center; }
       .side:first-child .chips { justify-content: center; }
     }
@@ -837,11 +689,8 @@
     @media (max-width: 440px) {
       body { padding: 0; background: var(--surface); }
       .stage { display: block; }
-      .side { display: none; }
-      .phone-shell {
-        width: 100vw; height: 100dvh;
-        border-radius: 0; padding: 0; box-shadow: none;
-      }
+      .side  { display: none; }
+      .phone-shell { width: 100vw; height: 100dvh; border-radius: 0; padding: 0; box-shadow: none; }
       .phone-shell::before { display: none; }
       .phone { border-radius: 0; }
       .bottom-nav { bottom: 6px; left: 6px; right: 6px; }
@@ -851,17 +700,16 @@
 <body>
 <main class="stage">
 
-  <!-- Left panel -->
+  <!-- Left -->
   <aside class="side">
     <div>
       <div class="eyebrow">HTML Mockup</div>
       <h1>AgenturAssistent – täglicher KI-Coach.</h1>
-      <p>Sprechen oder tippen, was den Tag schwer gemacht hat. Die KI erkennt Muster, erstellt Maßnahmen und verfolgt Fortschritte.</p>
+      <p>Sprechen oder tippen, was den Tag schwer gemacht hat. Die KI erkennt Muster, erstellt Maßnahmen und verfolgt Fortschritte nach.</p>
       <div class="chips">
         <span class="chip">Sprach- & Texteingabe</span>
         <span class="chip">KI-Coach</span>
         <span class="chip">Benchmark</span>
-        <span class="chip">Maßnahmensteuerung</span>
         <span class="chip">Work Sans · Material</span>
       </div>
     </div>
@@ -885,8 +733,8 @@
           </div>
         </div>
         <div class="header-actions">
-          <button class="notif-btn" id="notif-toggle" aria-label="Benachrichtigungen">
-            🔔
+          <button class="icon-btn" id="notif-toggle" aria-label="Benachrichtigungen">
+            <svg><use href="#ic-bell"/></svg>
             <span class="notif-badge">5</span>
           </button>
           <div class="avatar">JW</div>
@@ -897,44 +745,44 @@
 
         <!-- Notification overlay -->
         <div class="notif-panel" id="notif-panel">
-          <div class="notif-header">
+          <div class="notif-hdr">
             <h2>Benachrichtigungen</h2>
-            <button class="notif-close" id="notif-close">✕</button>
+            <button class="close-btn" id="notif-close">✕</button>
           </div>
           <div class="notif-scroll">
             <div class="notif-item">
-              <div class="notif-dot nd-danger">!</div>
+              <div class="notif-dot nd-danger"><svg><use href="#ic-alert"/></svg></div>
               <div>
                 <div class="notif-title">Maßnahme überfällig</div>
-                <div class="notif-text">Telefon-Triage wurde seit 7 Tagen nicht aktualisiert.</div>
+                <div class="notif-text">Telefon-Triage seit 7 Tagen nicht aktualisiert.</div>
               </div>
             </div>
             <div class="notif-item">
-              <div class="notif-dot nd-warn">⚡</div>
+              <div class="notif-dot nd-warn"><svg><use href="#ic-zap"/></svg></div>
               <div>
                 <div class="notif-title">Kennzahl auffällig</div>
-                <div class="notif-text">Beratungstermine liegen 22&nbsp;% unter Benchmark ähnlicher Agenturen.</div>
+                <div class="notif-text">Beratungstermine 22&nbsp;% unter Benchmark ähnlicher Agenturen.</div>
               </div>
             </div>
             <div class="notif-item">
-              <div class="notif-dot nd-ok">✓</div>
+              <div class="notif-dot nd-ok"><svg><use href="#ic-check"/></svg></div>
               <div>
                 <div class="notif-title">Neue Mitarbeiteranalyse</div>
-                <div class="notif-text">Eine Rückmeldung bestätigt unklare Zuständigkeiten im Schadenprozess.</div>
+                <div class="notif-text">Rückmeldung bestätigt unklare Zuständigkeiten im Schadenprozess.</div>
               </div>
             </div>
             <div class="notif-item">
-              <div class="notif-dot nd-primary">Z</div>
+              <div class="notif-dot nd-primary"><svg><use href="#ic-trend"/></svg></div>
               <div>
                 <div class="notif-title">Aktion aus der Zentrale</div>
-                <div class="notif-text">Neue Kampagne zur Altersvorsorge-Beratung jetzt verfügbar.</div>
+                <div class="notif-text">Neue Kampagne zur Altersvorsorge-Beratung verfügbar.</div>
               </div>
             </div>
             <div class="notif-item">
-              <div class="notif-dot nd-ok">✓</div>
+              <div class="notif-dot nd-ok"><svg><use href="#ic-check"/></svg></div>
               <div>
                 <div class="notif-title">Maßnahme abgeschlossen</div>
-                <div class="notif-text">„Akquiseblock Dienstag" wurde erfolgreich umgesetzt.</div>
+                <div class="notif-text">„Akquiseblock Dienstag" erfolgreich umgesetzt.</div>
               </div>
             </div>
           </div>
@@ -942,90 +790,161 @@
 
         <div class="content">
 
-          <!-- HEUTE -->
+          <!-- ── HEUTE ── -->
           <section class="view active" id="view-heute">
-            <div class="hero">
-              <div class="hero-label">Täglicher Führungscoach</div>
-              <div class="hero-title">Was war heute in deiner Agentur los?</div>
 
-              <div class="input-area">
-                <div class="input-row">
-                  <button class="mic-btn" id="mic-btn" title="Sprachaufnahme starten">🎙️</button>
-                  <div class="text-input-wrap">
-                    <textarea id="coach-input" rows="1" placeholder="Problem tippen oder Mikrofon nutzen …"></textarea>
-                  </div>
-                  <button class="send-btn" title="Senden">➤</button>
+            <div class="greeting">
+              <div class="greeting-label">Täglicher Führungscoach</div>
+              <div class="greeting-title">Was war heute in deiner Agentur los?</div>
+            </div>
+
+            <!-- Standalone input bar -->
+            <div class="input-bar">
+              <div class="input-row">
+                <div class="input-field-wrap">
+                  <textarea id="coach-input" rows="2"
+                    placeholder="Problem beschreiben …&#10;z.B. „Ich wurde heute ständig durch Schadensfälle unterbrochen.""></textarea>
                 </div>
-                <div class="input-hint">Mikrofon oder Text — ich erkenne Muster, Ursachen und Maßnahmen.</div>
+                <button class="send-btn" title="Senden">
+                  <svg><use href="#ic-send"/></svg>
+                </button>
+              </div>
+              <div class="input-divider"></div>
+              <div class="input-actions">
+                <button class="mic-pill" id="mic-btn">
+                  <svg><use href="#ic-mic" id="mic-icon-use"/></svg>
+                  <span id="mic-label">Sprechen</span>
+                </button>
+                <span class="input-spacer"></span>
+                <span style="font-size:11px;color:#9BAAB5">Shift+Enter = Zeilenumbruch</span>
               </div>
             </div>
 
-            <div class="chat-card">
+            <!-- Conversation — no outer card -->
+            <div class="convo">
               <div class="bubble user">Heute hat mich wieder gestresst, dass ich ständig bei Schadenfällen unterbrochen wurde. Dadurch komme ich kaum zu Beratungsterminen.</div>
               <div class="bubble ai"><strong>Erkanntes Muster:</strong> Die Agenturleitung wird operativ im Schadenprozess gebunden. Das wirkt direkt auf Vertriebskapazität und Terminquote.</div>
-              <div class="action-row">
+              <div class="convo-actions">
                 <button class="btn btn-primary">Maßnahme erstellen</button>
                 <button class="btn btn-ghost">Rückfrage stellen</button>
               </div>
             </div>
 
+            <!-- Flat step list -->
             <div class="section-head">
               <h2>Nächste Schritte</h2>
               <span class="count">3 offen</span>
             </div>
 
-            <div class="card">
-              <div class="card-title">⚡ Telefon- &amp; Schaden-Triage prüfen</div>
-              <p class="card-text">Feste Annahmezeiten, Eskalationslogik und ein sichtbares Schadenstatus-Board einführen.</p>
+            <div class="step-list">
+              <div class="step-item">
+                <div class="step-dot"><svg><use href="#ic-zap"/></svg></div>
+                <div>
+                  <div class="step-title">Telefon- &amp; Schaden-Triage prüfen</div>
+                  <div class="step-text">Feste Annahmezeiten, Eskalationslogik und Schadenstatus-Board einführen.</div>
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-dot"><svg><use href="#ic-users"/></svg></div>
+                <div>
+                  <div class="step-title">Mitarbeiterperspektive einholen</div>
+                  <div class="step-text">2 Mitarbeiter zu Aufgabenverteilung und Unterbrechungssituation befragen.</div>
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-dot"><svg><use href="#ic-chart"/></svg></div>
+                <div>
+                  <div class="step-title">Beratungszeit-Block einplanen</div>
+                  <div class="step-text">Festen Slot ohne operative Unterbrechung für Kundentermine reservieren.</div>
+                </div>
+              </div>
             </div>
-            <div class="card">
-              <div class="card-title">💬 Mitarbeiterperspektive einholen</div>
-              <p class="card-text">2 Mitarbeiter zu Aufgabenverteilung und Unterbrechungssituation befragen.</p>
-            </div>
+
           </section>
 
-          <!-- ANALYSE -->
+          <!-- ── ANALYSE ── -->
           <section class="view" id="view-analyse">
-            <div class="section-head">
+
+            <div class="section-head" style="margin-top:4px">
               <h2>Analyse</h2>
               <span class="count">4 Quellen</span>
             </div>
 
-            <div class="analysis-grid">
-              <div class="tile">
-                <div class="tile-icon">🧭</div>
-                <div><div class="tile-name">Eigene Analyse</div><div class="tile-meta">Tägliche Reflexion · 12 Einträge</div></div>
-                <div class="chevron">›</div>
+            <div class="accord">
+              <div class="accord-item open">
+                <div class="accord-head" data-accord>
+                  <div class="accord-icon"><svg><use href="#ic-compass"/></svg></div>
+                  <div>
+                    <div class="accord-name">Eigene Analyse</div>
+                    <div class="accord-meta">Tägliche Reflexion · 12 Einträge</div>
+                  </div>
+                  <div class="accord-chev"><svg><use href="#ic-chevron-right"/></svg></div>
+                </div>
+                <div class="accord-body">
+                  <p>In 5 von 12 Reflexionen taucht das Thema operative Unterbrechung auf. Die Einträge zeigen ein wiederkehrendes Muster: Schadenfälle und Telefonanfragen unterbrechen Beratungsblöcke.</p>
+                  <p>Durchschnittliche Eintragsfrequenz: 4,2&times; pro Woche. Letzter Eintrag heute.</p>
+                </div>
               </div>
-              <div class="tile">
-                <div class="tile-icon">👥</div>
-                <div><div class="tile-name">Mitarbeiteranalyse</div><div class="tile-meta">3 von 5 Rückmeldungen</div></div>
-                <div class="chevron">›</div>
+
+              <div class="accord-item">
+                <div class="accord-head" data-accord>
+                  <div class="accord-icon"><svg><use href="#ic-users"/></svg></div>
+                  <div>
+                    <div class="accord-name">Mitarbeiteranalyse</div>
+                    <div class="accord-meta">3 von 5 Rückmeldungen</div>
+                  </div>
+                  <div class="accord-chev"><svg><use href="#ic-chevron-right"/></svg></div>
+                </div>
+                <div class="accord-body">
+                  <p>3 Mitarbeiter haben geantwortet. Hauptthemen: unklare Zuständigkeiten bei Schaden (alle 3), fehlende Eskalationslogik (2 von 3).</p>
+                  <p>2 Rückmeldungen stehen noch aus — Erinnerung geplant für Montag.</p>
+                </div>
               </div>
-              <div class="tile">
-                <div class="tile-icon">⭐</div>
-                <div><div class="tile-name">Kundenanalyse</div><div class="tile-meta">18 Antworten · Ø 4,1/5</div></div>
-                <div class="chevron">›</div>
+
+              <div class="accord-item">
+                <div class="accord-head" data-accord>
+                  <div class="accord-icon"><svg><use href="#ic-star"/></svg></div>
+                  <div>
+                    <div class="accord-name">Kundenanalyse</div>
+                    <div class="accord-meta">18 Antworten · Ø 4,1/5</div>
+                  </div>
+                  <div class="accord-chev"><svg><use href="#ic-chevron-right"/></svg></div>
+                </div>
+                <div class="accord-body">
+                  <p>Kundenzufriedenheit liegt bei Ø 4,1/5. Stärken: Freundlichkeit, Erreichbarkeit. Schwäche: Rückrufzeit bei Schadensmeldungen (Ø 2,4/5).</p>
+                  <p>Offene Beschwerde: Kunde Müller wartet seit 5 Tagen auf Rückmeldung.</p>
+                </div>
               </div>
-              <div class="tile">
-                <div class="tile-icon">🤝</div>
-                <div><div class="tile-name">Gespräch Regionalleitung</div><div class="tile-meta">Letztes Gespräch: 10.06.</div></div>
-                <div class="chevron">›</div>
+
+              <div class="accord-item">
+                <div class="accord-head" data-accord>
+                  <div class="accord-icon"><svg><use href="#ic-handshake"/></svg></div>
+                  <div>
+                    <div class="accord-name">Gespräch Regionalleitung</div>
+                    <div class="accord-meta">Letztes Gespräch: 10.06.</div>
+                  </div>
+                  <div class="accord-chev"><svg><use href="#ic-chevron-right"/></svg></div>
+                </div>
+                <div class="accord-body">
+                  <p>Letzte Rückmeldung: Agentur liegt bei Vertriebszielen 18&nbsp;% unter Plan. Regionalleiter empfiehlt stärkeren Fokus auf Terminquote.</p>
+                  <p>Nächstes Gespräch: 24.06. — Vorbereitung als Maßnahme geplant.</p>
+                </div>
               </div>
             </div>
 
-            <div class="section-head" style="margin-top:20px">
-              <h2>KI-Einschätzung</h2>
+            <div class="ai-insight" style="margin-top:16px">
+              <div class="card-title">
+                <svg><use href="#ic-search"/></svg>
+                KI-Einschätzung
+              </div>
+              <p style="font-size:12px;color:var(--on-muted);line-height:1.5">Alle vier Quellen bestätigen dasselbe Muster: operative Unterbrechungen binden Agenturleitung und beeinflussen Vertrieb, Kundenzufriedenheit und Teamzufriedenheit gleichzeitig.</p>
             </div>
-            <div class="card">
-              <div class="card-title">🔎 Wiederkehrendes Muster</div>
-              <p class="card-text">In 5 von 12 Reflexionen taucht operative Unterbrechung auf. Mitarbeiterfeedback bestätigt unklare Zuständigkeiten bei Schaden und Telefonie.</p>
-            </div>
+
           </section>
 
-          <!-- MASSNAHMEN -->
+          <!-- ── MASSNAHMEN ── -->
           <section class="view" id="view-massnahmen">
-            <div class="section-head">
+            <div class="section-head" style="margin-top:4px">
               <h2>Maßnahmen</h2>
               <span class="count">2 neu</span>
             </div>
@@ -1034,11 +953,11 @@
               <div class="measure-head">
                 <div>
                   <div class="measure-title">Schadenstatus-Board einführen</div>
-                  <p class="card-text">Reduziert Rückfragen und macht offene Vorgänge sichtbar.</p>
+                  <div class="measure-text">Reduziert Rückfragen und macht offene Vorgänge sichtbar.</div>
                 </div>
                 <span class="tag tag-new">Neu</span>
               </div>
-              <div class="action-row">
+              <div style="display:flex;gap:7px;flex-wrap:wrap">
                 <button class="btn btn-primary">Annehmen</button>
                 <button class="btn btn-ghost">Anpassen</button>
                 <button class="btn btn-ghost">Ablehnen</button>
@@ -1048,8 +967,8 @@
             <div class="measure">
               <div class="measure-head">
                 <div>
-                  <div class="measure-title">Akquiseblock Dienstag 09:00</div>
-                  <p class="card-text">Wöchentlich 20 aktive Bestandskundenkontakte.</p>
+                  <div class="measure-title">Akquiseblock Di 09:00</div>
+                  <div class="measure-text">Wöchentlich 20 aktive Bestandskundenkontakte.</div>
                 </div>
                 <span class="tag tag-ok">Aktiv</span>
               </div>
@@ -1063,7 +982,7 @@
               <div class="measure-head">
                 <div>
                   <div class="measure-title">Telefon-Triage morgens</div>
-                  <p class="card-text">Eine Person nimmt Anfragen auf und verteilt Rückrufe strukturiert.</p>
+                  <div class="measure-text">Eine Person nimmt Anfragen auf und verteilt Rückrufe strukturiert.</div>
                 </div>
                 <span class="tag tag-warn">Überfällig</span>
               </div>
@@ -1074,25 +993,35 @@
             </div>
           </section>
 
-          <!-- DASHBOARD -->
+          <!-- ── DASHBOARD ── -->
           <section class="view" id="view-dashboard">
-            <div class="hero">
+            <div class="hero" style="margin-top:4px">
               <div class="hero-label">Agenturgesundheit</div>
               <div class="hero-title">Score 68/100 – stabil, aber operativ überlastet.</div>
-              <div style="font-size:12px;opacity:.8;margin-top:10px;position:relative;z-index:1;">
-                Größte Abweichung: Schadenmanagement, Telefonie, Vertriebszeit.
-              </div>
+              <div class="hero-sub">Größte Abweichung: Schadenmanagement, Telefonie, Vertriebszeit.</div>
             </div>
 
             <div class="metric-grid">
-              <div class="metric"><div class="metric-val">18</div><div class="metric-label">Beratungstermine diesen Monat</div></div>
-              <div class="metric"><div class="metric-val">42</div><div class="metric-label">Offene Service&shy;vorgänge</div></div>
-              <div class="metric"><div class="metric-val">74&nbsp;%</div><div class="metric-label">Rückrufquote < 24&nbsp;h</div></div>
-              <div class="metric"><div class="metric-val">3,1</div><div class="metric-label">Team-Stimmung (Interviews)</div></div>
+              <div class="metric">
+                <div class="metric-val">18</div>
+                <div class="metric-label">Beratungstermine diesen Monat</div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">42</div>
+                <div class="metric-label">Offene Service&shy;vorgänge</div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">74&nbsp;%</div>
+                <div class="metric-label">Rückrufquote &lt;&nbsp;24&nbsp;h</div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">3,1</div>
+                <div class="metric-label">Team-Stimmung (Interviews)</div>
+              </div>
             </div>
 
             <div class="section-head"><h2>Benchmark-Reifegrad</h2></div>
-            <div class="card">
+            <div class="bench-card">
               <div class="bench-list">
                 <div class="bench-row">
                   <div class="bench-head"><span>Führung</span><span>3/4</span></div>
@@ -1114,67 +1043,77 @@
             </div>
           </section>
 
-          <!-- REPORT -->
+          <!-- ── REPORT ── -->
           <section class="view" id="view-reporting">
-            <div class="section-head">
+            <div class="section-head" style="margin-top:4px">
               <h2>Reporting</h2>
               <span class="count">PDF</span>
             </div>
             <div class="report-card">
               <div class="report-title">Report für eigene Agentur</div>
-              <p class="card-text">Maßnahmenplan, Fortschritte, offene Aufgaben und nächste Schritte für das Team.</p>
-              <div class="action-row"><button class="btn btn-primary">PDF erstellen</button></div>
+              <div class="report-text">Maßnahmenplan, Fortschritte, offene Aufgaben und nächste Schritte für das Team.</div>
+              <button class="btn btn-primary">PDF erstellen</button>
             </div>
             <div class="report-card">
               <div class="report-title">Report für Regionalleitung</div>
-              <p class="card-text">Reifegrad, Risiken, Unterstützungsbedarf und Entwicklung seit dem letzten Coaching.</p>
-              <div class="action-row"><button class="btn btn-primary">PDF erstellen</button></div>
+              <div class="report-text">Reifegrad, Risiken, Unterstützungsbedarf und Entwicklung seit dem letzten Coaching.</div>
+              <button class="btn btn-primary">PDF erstellen</button>
             </div>
             <div class="report-card">
               <div class="report-title">Report für Zentrale</div>
-              <p class="card-text">Aggregierte Erkenntnisse zu Prozessproblemen, Schulungsbedarfen und zentralen Aktionen.</p>
-              <div class="action-row"><button class="btn btn-primary">PDF erstellen</button></div>
+              <div class="report-text">Aggregierte Erkenntnisse zu Prozessproblemen, Schulungsbedarfen und zentralen Aktionen.</div>
+              <button class="btn btn-primary">PDF erstellen</button>
             </div>
           </section>
 
         </div><!-- .content -->
 
         <nav class="bottom-nav">
-          <button class="nav-item active" data-view="heute"><span class="nav-icon">🎙️</span><span>Heute</span></button>
-          <button class="nav-item" data-view="analyse"><span class="nav-icon">🔎</span><span>Analyse</span></button>
-          <button class="nav-item" data-view="massnahmen"><span class="nav-icon">✅</span><span>Maßnahmen</span></button>
-          <button class="nav-item" data-view="dashboard"><span class="nav-icon">📊</span><span>Board</span></button>
-          <button class="nav-item" data-view="reporting"><span class="nav-icon">📄</span><span>Report</span></button>
+          <button class="nav-item active" data-view="heute">
+            <span class="nav-icon"><svg><use href="#ic-mic"/></svg></span><span>Heute</span>
+          </button>
+          <button class="nav-item" data-view="analyse">
+            <span class="nav-icon"><svg><use href="#ic-search"/></svg></span><span>Analyse</span>
+          </button>
+          <button class="nav-item" data-view="massnahmen">
+            <span class="nav-icon"><svg><use href="#ic-check"/></svg></span><span>Maßnahmen</span>
+          </button>
+          <button class="nav-item" data-view="dashboard">
+            <span class="nav-icon"><svg><use href="#ic-chart"/></svg></span><span>Board</span>
+          </button>
+          <button class="nav-item" data-view="reporting">
+            <span class="nav-icon"><svg><use href="#ic-file"/></svg></span><span>Report</span>
+          </button>
         </nav>
 
       </div><!-- .screen -->
     </div><!-- .phone -->
   </section>
 
-  <!-- Right panel -->
+  <!-- Right -->
   <aside class="side">
     <div class="note-block">
       <h3>Produktlogik</h3>
-      <p style="font-size:13px;color:var(--on-muted);line-height:1.6">Startpunkt ist nicht Reporting, sondern das tägliche Problem der Agenturleitung — gesprochen oder getippt. Die KI macht daraus Diagnose, Maßnahme und Nachverfolgung.</p>
+      <p style="font-size:13px;color:var(--on-muted);line-height:1.6">Startpunkt ist das tägliche Problem — gesprochen oder getippt. Die KI macht daraus Diagnose, Maßnahme und Nachverfolgung.</p>
     </div>
     <div class="note-block">
       <h3>Bereiche</h3>
       <ul>
-        <li>Heute — Sprach- und Text-Coach-Einstieg</li>
-        <li>Analyse — Eigen-, Mitarbeiter-, Kunden- und Regionalleiter-Perspektive</li>
+        <li>Heute — flache Eingabe, Konversation, Schritte</li>
+        <li>Analyse — ausklappbare Quellen (Accordion)</li>
         <li>Maßnahmen — Annahme, Anpassung, Ablehnung</li>
         <li>Board — Benchmark und KPIs</li>
-        <li>Report — PDF für Agentur, Regionalleitung und Zentrale</li>
+        <li>Report — PDF für drei Zielgruppen</li>
       </ul>
     </div>
     <div class="note-block">
       <h3>Design-DNA</h3>
       <ul>
         <li>Work Sans — wie das Flutter-Repo</li>
-        <li>Navy ↔ Teal Palette des Repos</li>
-        <li>8 px Raster, r = 8/16/24/32/40 px</li>
-        <li>Material-Schatten, keine Glassmorphism-Tricks</li>
-        <li>Notifikationen im Header (Bell + Badge)</li>
+        <li>Navy ↔ Teal Palette</li>
+        <li>SVG Linien-Icons — kein Emoji</li>
+        <li>Keine geschachtelten Karten auf Heute</li>
+        <li>Glocke mit Badge im Header</li>
       </ul>
     </div>
   </aside>
@@ -1200,7 +1139,7 @@
       btn.classList.add('active');
       views.forEach(v => v.classList.remove('active'));
       document.getElementById('view-' + t).classList.add('active');
-      document.getElementById('brand-sub').textContent = subMap[t] || 'AgenturAssistent';
+      document.getElementById('brand-sub').textContent = subMap[t] || '';
       document.querySelector('.content').scrollTop = 0;
     });
   });
@@ -1209,26 +1148,39 @@
   const panel  = document.getElementById('notif-panel');
   const toggle = document.getElementById('notif-toggle');
   const close  = document.getElementById('notif-close');
-
   toggle.addEventListener('click', () => panel.classList.toggle('open'));
   close.addEventListener('click',  () => panel.classList.remove('open'));
 
   /* ── Mic button ── */
-  const micBtn = document.getElementById('mic-btn');
-  let micActive = false;
+  const micBtn   = document.getElementById('mic-btn');
+  const micLabel = document.getElementById('mic-label');
+  const micUse   = document.getElementById('mic-icon-use');
+  let micActive  = false;
 
   micBtn.addEventListener('click', () => {
     micActive = !micActive;
     micBtn.classList.toggle('active', micActive);
-    micBtn.title = micActive ? 'Aufnahme stoppen' : 'Sprachaufnahme starten';
-    micBtn.textContent = micActive ? '⏹️' : '🎙️';
+    micLabel.textContent = micActive ? 'Stopp' : 'Sprechen';
+    micUse.setAttribute('href', micActive ? '#ic-stop' : '#ic-mic');
   });
 
   /* ── Auto-grow textarea ── */
   const ta = document.getElementById('coach-input');
   ta.addEventListener('input', () => {
     ta.style.height = 'auto';
-    ta.style.height = Math.min(ta.scrollHeight, 72) + 'px';
+    ta.style.height = Math.min(ta.scrollHeight, 88) + 'px';
+  });
+
+  /* ── Accordion ── */
+  document.querySelectorAll('[data-accord]').forEach(head => {
+    head.addEventListener('click', () => {
+      const item = head.closest('.accord-item');
+      const wasOpen = item.classList.contains('open');
+      // close all
+      document.querySelectorAll('.accord-item').forEach(i => i.classList.remove('open'));
+      // open clicked if it wasn't open
+      if (!wasOpen) item.classList.add('open');
+    });
   });
 </script>
 </body>
